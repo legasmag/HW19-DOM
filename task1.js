@@ -59,8 +59,8 @@ function printParticipant({name, team, interests}) {
     return `Name: ${name}, team: ${team}, first interest: ${firstInterest}, rest interests: ${rest}`;
 }
 
-part1 = new Participant("Jack Reed", "Cowboys", ["knitting", "shooting", "beer brewing"]);
-part2 = new Participant(123, "Stars", ["drinking", "smuggling"]);
+const part1 = new Participant("Jack Reed", "Cowboys", ["knitting", "shooting", "beer brewing"]);
+const part2 = new Participant(123, "Stars", ["drinking", "smuggling"]);
 
 console.log(part1.getInfo());
 console.log(printParticipant(part1));
